@@ -1,0 +1,6 @@
+{
+  "name": "Pawan's AI Agent",
+  "description": "नेपाली लेखनको शुद्धाशुद्धि जाँच तथा पूर्ण शुद्ध लेख तयार गर्ने AI Portal।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
